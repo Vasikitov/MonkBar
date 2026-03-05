@@ -1,0 +1,22 @@
+## Interface: 120001
+## Title: |cff9b8dc4Monk|r|cffccbbffBar|r
+## Notes: Animated resource bar for Windwalker (Chi) and Brewmaster (Stagger)
+## Author: Wazo
+## Version: 1.0.0
+## SavedVariables: MonkBarDB
+
+## Libraries
+Libs/LibStub/LibStub.lua
+Libs/CallbackHandler-1.0/CallbackHandler-1.0.lua
+Libs/LibSharedMedia-3.0/LibSharedMedia-3.0.lua
+
+## Core
+MonkBar.lua
+
+## GUI Framework
+GUI/Widgets.lua
+GUI/SettingsPanel.lua
+
+## Modules
+MonkBar_Windwalker.lua
+MonkBar_Brewmaster.lua
